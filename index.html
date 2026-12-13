@@ -642,7 +642,7 @@ mjx-container[display="true"] + br {
         <div class="label text-third-text-color text-sm">Categories</div>
     </a>
     <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
-        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">8</div>
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">11</div>
         <div class="label text-third-text-color text-sm">Posts</div>
     </a>
 </div>
@@ -661,6 +661,224 @@ mjx-container[display="true"] + br {
 			<div class="main-content">
 				<div class="home-content-container">
     <ul class="home-article-list">
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/12/13/web_%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C_03/">
+                            web_命令执行（三）：进阶命令执行绕过
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            web47if(!preg_match("/\;|cat|flag| |[0-9]|\\$|\*|more|less|head|sort|tail/i", $c))同上payload
+
+more:分页查看文件内容，一次显示一屏，按空格翻页。
+less:和 more 类似，但功能更强，支持上下翻页、搜索。
+head:显示文件开头若干行，默认前 10 行。
+tail:显示文件末尾若干行，默认后 ...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Sun Dec 13 2026 11:00:44 GMT+0800">
+                
+                    2026-12-13
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/wp/">wp</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/ctf/">ctf</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/12/13/web_%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C_03/">Read more<span class="seo-reader-text">web_命令执行（三）：进阶命令执行绕过</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/11/17/web_%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C_02/">
+                            web_命令执行（二）：无字母数字与黑名单绕过
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            web4112if(!preg_match('/[0-9]|[a-z]|\^|\+|\~|\$|\[|\]|\{|\}|\&amp;|\-/i', $c)){           eval("echo($c);");}
+
+ban了数字、字母、异或、取反、加号、$、中大括号、&amp;、减号等等，最终只执行一个echo,ban的太严了，我一开始写了个脚本看能拼出什么字母，发现完全拼不出syst...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Tue Nov 17 2026 11:00:44 GMT+0800">
+                
+                    2026-11-17
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/wp/">wp</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/ctf/">ctf</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/11/17/web_%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C_02/">Read more<span class="seo-reader-text">web_命令执行（二）：无字母数字与黑名单绕过</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
+        
+            <li class="home-article-item">
+
+                
+
+                
+
+                
+                <div class="flex flex-col gap-5 px-7 pb-7 pt-7">
+                    <h3 class="home-article-title">
+                        <a href="/2026/10/29/web_%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C_01/">
+                            web_命令执行（一）：命令执行与基础过滤
+                        </a>
+                    </h3>
+
+                    <div class="home-article-content markdown-body">
+                        
+                            
+                            前言对于所有前面没解释过的函数都会解释，包括python和php,一方面是自己学习，一方面也给看我这份记录的师傅们解释……不过真有人看吗😭
+web29进入靶场进行代码审计。
+
+接受get参数c
+对c进行正则匹配检查：preg_match("/flag/i", $c) preg_match意为对c字符串检索是否有flag字符串，/i表示不区分大小写
+若没有匹配，则执行c
+
+因为这个限制比较少...
+                        
+                    </div>
+
+                    <div class="home-article-meta-info-container">
+    <div class="home-article-meta-info">
+        <span><i class="fa-solid fa-calendars"></i>&nbsp;
+            <span class="home-article-date" data-date="Thu Oct 29 2026 11:00:44 GMT+0800">
+                
+                    2026-10-29
+                
+            </span>
+        </span>
+        
+            <span class="home-article-category">
+                <i class="fa-solid fa-folders"></i>&nbsp;
+            <ul>
+                
+                
+                    
+                        
+                        <li>
+                            <a href="/categories/wp/">wp</a>&nbsp;
+                        </li>
+                    
+                    
+                
+            </ul>
+        </span>
+        
+        
+            <span class="home-article-tag">
+                <i class="fa-solid fa-tags"></i>&nbsp;
+                <ul>
+                    
+                        <li>
+                            
+                            <a href="/tags/ctf/">ctf</a>&nbsp;
+                        </li>
+                    
+                </ul>
+            </span>
+        
+    </div>
+
+    <a href="/2026/10/29/web_%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C_01/">Read more<span class="seo-reader-text">web_命令执行（一）：命令执行与基础过滤</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
+</div>
+
+                </div>
+            </li>
         
             <li class="home-article-item">
 
@@ -1222,92 +1440,11 @@ Hell City[solved]初步测试发现是拼接url访问目的地址
                 </div>
             </li>
         
-            <li class="home-article-item">
-
-                
-
-                
-                    
-                
-
-                
-                    <div id="home-article-thumbnail" class="home-article-thumbnail relative h-[150px] overflow-hidden rounded-t-large">
-                        <a href="/2026/01/22/blog%E9%87%8D%E6%96%B0%E5%BC%80%E5%BC%A0%E7%A2%8E%E7%A2%8E%E5%BF%B5/">
-                            <img src="/images/covers/Hilda.png" alt="blog重新开张碎碎念" class="w-full h-full object-cover dark:brightness-75 transition-all" />
-                        </a>
-                    </div>
-                
-                <div class="flex flex-col gap-5 px-7 pb-7 pt-5">
-                    <h3 class="home-article-title">
-                        <a href="/2026/01/22/blog%E9%87%8D%E6%96%B0%E5%BC%80%E5%BC%A0%E7%A2%8E%E7%A2%8E%E5%BF%B5/">
-                            blog重新开张碎碎念
-                        </a>
-                    </h3>
-
-                    <div class="home-article-content markdown-body">
-                        
-                            
-                            这个blog也是重新开张了，真是不容易啊（
-本来想白嫖一个服务器试试动态blog,也注册了域名成功绑定了ip，结果倒在icp备案不允许按量计费的实例上了，含泪回来重新开张静态blog。
-以后blog就随便扔点乱七八糟的东西了，比如说今天开荒终末地开到头晕（
-也可能扔点无意义成分混杂意识流的文字和水平很烂的摸鱼？
-以及希望每天都能睡好。
-
-                        
-                    </div>
-
-                    <div class="home-article-meta-info-container">
-    <div class="home-article-meta-info">
-        <span><i class="fa-solid fa-calendars"></i>&nbsp;
-            <span class="home-article-date" data-date="Thu Jan 22 2026 20:06:35 GMT+0800">
-                
-                    2026-01-22
-                
-            </span>
-        </span>
-        
-            <span class="home-article-category">
-                <i class="fa-solid fa-folders"></i>&nbsp;
-            <ul>
-                
-                
-                    
-                        
-                        <li>
-                            <a href="/categories/%E9%9A%8F%E7%AC%94/">随笔</a>&nbsp;
-                        </li>
-                    
-                    
-                
-            </ul>
-        </span>
-        
-        
-            <span class="home-article-tag">
-                <i class="fa-solid fa-tags"></i>&nbsp;
-                <ul>
-                    
-                        <li>
-                            
-                            <a href="/tags/%E7%A2%8E%E7%A2%8E%E5%BF%B5/">碎碎念</a>&nbsp;
-                        </li>
-                    
-                </ul>
-            </span>
-        
-    </div>
-
-    <a href="/2026/01/22/blog%E9%87%8D%E6%96%B0%E5%BC%80%E5%BC%A0%E7%A2%8E%E7%A2%8E%E5%BF%B5/">Read more<span class="seo-reader-text">blog重新开张碎碎念</span>&nbsp;<i class="fa-solid fa-angle-right"></i></a>
-</div>
-
-                </div>
-            </li>
-        
     </ul>
 
     <div class="home-paginator px-7 py-5">
         <div class="paginator">
-	<span class="page-number current">1</span>
+	<span class="page-number current">1</span><a class="page-number" href="/page/2/">2</a><a class="extend next" rel="next" href="/page/2/"><i class="fa-regular fa-angle-right"></i></a>
 </div>
   
     </div>
